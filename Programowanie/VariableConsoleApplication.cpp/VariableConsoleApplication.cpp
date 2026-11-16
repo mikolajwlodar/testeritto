@@ -225,7 +225,7 @@ void task10()
 	std::cout << "Podaj cene trzeciego produktu:\n";
 	std::cin >> thirdPrice;
 
-	float 
+
 
 }
 
