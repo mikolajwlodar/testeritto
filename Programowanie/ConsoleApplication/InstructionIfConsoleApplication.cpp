@@ -319,18 +319,35 @@ void task8()
 	int difference = numberOfDeliveredItems - numberOfOrderedItems;
 	std::cout << "Różnica wynosi: " << difference << "\n";
 }
-//Odległość od punktu zerowego**
-//Wczytaj całkowitą współrzędną punktu na osi liczbowej.
-// Oblicz jego odległość od zera.Przykładowo punkty o współrzędnych `-5` i `5` znajdują się w odległości `5` od zera.
-// Wykorzystaj instrukcję warunkową.
-void task8()
+//Koszt dostawy zamówienia
+//Wczytaj wartość zakupów.Dla zakupów o wartości co najmniej 200 zł dostawa jest bezpłatna,
+// a dla mniejszych zamówień kosztuje 15 zł.Oblicz i wyświetl koszt dostawy oraz łączną kwotę do zapłaty.
+
+void task9()
 {
-	int number;
-	std::cout << "Podaj całkowitą współrzędną punktu na osi liczbowej\n";
-	std::cin >> number;
+	int orderValue;
+	std::cout << "Podaj wartość zakupów\n";
+	std::cin >> orderValue;
+
+	if (orderValue > 200)
+		std::cout << "Dostawa jest darmowa\n";
+	else if (orderValue < 200)
+		std::cout << "Dostawa kosztuje 15zł\n";
+}
+//Pakowanie produktów**
+//Wczytaj dodatnią całkowitą liczbę produktów.Sprawdź osobno,
+// czy wszystkie produkty można zapakować do pełnych opakowań po 3 sztuki
+// oraz do pełnych opakowań po 5 sztuk.Następnie poinformuj,
+// czy oba sposoby pakowania są możliwe bez pozostawienia produktów luzem.
+void task10()
+{
+	int numberOfItems;
+	std::cout << "Podaj dodatnią całkowitą liczbe produktów";
+	std::cin >> numberOfItems;
+	if (numberOfItems % 3 == 0)
+		std::cout << 
 
 }
-
 
 
 
@@ -339,5 +356,5 @@ int main()
 {
 	setlocale(LC_CTYPE, "polish");
 
-	task8();
+	task10();
 }

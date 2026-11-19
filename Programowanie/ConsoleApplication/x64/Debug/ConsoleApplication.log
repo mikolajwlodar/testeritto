@@ -1,2 +1,2 @@
 ﻿  InstructionIfConsoleApplication.cpp
-  ConsoleApplication.vcxproj -> C:\Users\Uczen\Desktop\testeritto\Programowanie\x64\Debug\ConsoleApplication.exe
+C:\Users\Uczen\Desktop\testeritto\Programowanie\ConsoleApplication\InstructionIfConsoleApplication.cpp(348,1): error C2059: syntax error: '}'
