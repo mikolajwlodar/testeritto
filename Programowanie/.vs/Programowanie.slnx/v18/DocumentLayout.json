@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\",
+  "WorkspaceRootPath": "C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0FF01820-1AFE-4354-B01C-66F5F88C58B0}|ConsoleApplication\\ConsoleApplication.vcxproj|C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\ConsoleApplication\\InstructionIfConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0FF01820-1AFE-4354-B01C-66F5F88C58B0}|ConsoleApplication\\ConsoleApplication.vcxproj|solutionrelative:ConsoleApplication\\InstructionIfConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{0FF01820-1AFE-4354-B01C-66F5F88C58B0}|ConsoleApplication\\ConsoleApplication.vcxproj|C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\ConsoleApplication\\LoopDoWhileConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0FF01820-1AFE-4354-B01C-66F5F88C58B0}|ConsoleApplication\\ConsoleApplication.vcxproj|solutionrelative:ConsoleApplication\\LoopDoWhileConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C3A289F3-301C-452E-A17B-4CC6731DD4A7}|VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp.vcxproj|C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{C3A289F3-301C-452E-A17B-4CC6731DD4A7}|VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp.vcxproj|C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{C3A289F3-301C-452E-A17B-4CC6731DD4A7}|VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp.vcxproj|solutionrelative:VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -18,32 +18,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "InstructionIfConsoleApplication.cpp",
-              "DocumentMoniker": "C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\ConsoleApplication\\InstructionIfConsoleApplication.cpp",
-              "RelativeDocumentMoniker": "ConsoleApplication\\InstructionIfConsoleApplication.cpp",
-              "ToolTip": "C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\ConsoleApplication\\InstructionIfConsoleApplication.cpp*",
-              "RelativeToolTip": "ConsoleApplication\\InstructionIfConsoleApplication.cpp*",
-              "ViewState": "AgIAAFABAAAAAAAAAAAAAGQBAAAHAAAAAAAAAA==",
+              "Title": "LoopDoWhileConsoleApplication.cpp",
+              "DocumentMoniker": "C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\ConsoleApplication\\LoopDoWhileConsoleApplication.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication\\LoopDoWhileConsoleApplication.cpp",
+              "ToolTip": "C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\ConsoleApplication\\LoopDoWhileConsoleApplication.cpp*",
+              "RelativeToolTip": "ConsoleApplication\\LoopDoWhileConsoleApplication.cpp*",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAACoBAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-16T06:45:15.844Z",
+              "WhenOpened": "2026-12-07T06:51:35.478Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "VariableConsoleApplication.cpp",
-              "DocumentMoniker": "C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
+              "DocumentMoniker": "C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
               "RelativeDocumentMoniker": "VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
-              "ToolTip": "C:\\Users\\Uczen\\Desktop\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
+              "ToolTip": "C:\\Users\\Uczen\\Desktop\\TESTERITO\\testeritto\\Programowanie\\VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
               "RelativeToolTip": "VariableConsoleApplication.cpp\\VariableConsoleApplication.cpp",
               "ViewState": "AgIAAKwAAAAAAAAAAAAQwOkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",

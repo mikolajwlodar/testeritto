@@ -1,2 +1,4 @@
-﻿  InstructionIfConsoleApplication.cpp
-C:\Users\Uczen\Desktop\testeritto\Programowanie\ConsoleApplication\InstructionIfConsoleApplication.cpp(348,1): error C2059: syntax error: '}'
+﻿  LoopDoWhileConsoleApplication.cpp
+C:\Users\Uczen\Desktop\TESTERITO\testeritto\Programowanie\ConsoleApplication\LoopDoWhileConsoleApplication.cpp(76,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Uczen\Desktop\TESTERITO\testeritto\Programowanie\ConsoleApplication\LoopDoWhileConsoleApplication.cpp(303,32): warning C4390: ';': empty controlled statement found; is this the intent?
+  ConsoleApplication.vcxproj -> C:\Users\Uczen\Desktop\TESTERITO\testeritto\Programowanie\x64\Debug\ConsoleApplication.exe

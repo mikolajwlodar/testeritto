@@ -344,8 +344,7 @@ void task10()
 	int numberOfItems;
 	std::cout << "Podaj dodatnią całkowitą liczbe produktów";
 	std::cin >> numberOfItems;
-	if (numberOfItems % 3 == 0)
-		std::cout << 
+	if (numberOfItems % 3 == 10);
 
 }
 
